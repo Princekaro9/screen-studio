@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+dist/
+build/
+*.spec
+
+.phase2-validation/
+.phase2-validation-app/
+.phase5-validation/
+.phase6-validation/
+.phone-audio-validation/
+.final-validation/
+.library-validation/
+.audio-validation/
